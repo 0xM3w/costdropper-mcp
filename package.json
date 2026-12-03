@@ -1,0 +1,19 @@
+{
+  "name": "costdropper-mcp",
+  "version": "1.0.0",
+  "description": "Live late-2026 AI API token & B2B SaaS cost calculator MCP server powered by Costdropper.com",
+  "type": "module",
+  "bin": {
+    "costdropper-mcp": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "homepage": "https://costdropper.com/mcp/",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2"
+  }
+}
