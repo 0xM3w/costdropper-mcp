@@ -9,6 +9,9 @@
   "files": [
     "index.js"
   ],
+  "scripts": {
+    "build": "node --check index.js"
+  },
   "engines": {
     "node": ">=22"
   },
